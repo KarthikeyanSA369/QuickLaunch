@@ -1,5 +1,5 @@
-<img width="1277" height="1232" alt="Rainbow Q Rocket Logo" src="https://github.com/user-attachments/assets/cfaa8cef-4902-405e-9cbb-e64eee5d4663" />
-# QuickLaunch
+<img width="700" height="700" alt="Rainbow Q Rocket Logo" src="https://github.com/user-attachments/assets/cfaa8cef-4902-405e-9cbb-e64eee5d4663" />
+## QuickLaunch
 
 **Your favorite websites, one click away.**
 
